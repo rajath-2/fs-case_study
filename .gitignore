@@ -1,0 +1,47 @@
+# Dependencies
+**/node_modules/
+
+# Build output
+**/dist/
+**/build/
+**/out/
+
+# TypeScript declaration maps (generated)
+**/*.d.ts
+**/*.d.ts.map
+**/*.js.map
+
+# Compiled JS (from TS)
+solutions/**/*.js
+solutions/**/*.js.map
+solutions/**/*.d.ts
+solutions/**/*.d.ts.map
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage (if tests are ever added)
+coverage/
+.nyc_output/
+
+# Temp
+.tmp/
+temp/
